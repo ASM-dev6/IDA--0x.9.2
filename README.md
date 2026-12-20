@@ -1,4 +1,3 @@
-# Offline Execution & Binary Patch Notes
 
 ![Build](https://img.shields.io/badge/Build-Under_work-yellow)
 ![Keyfile](https://img.shields.io/badge/hexlic-Not_Required-blue)
