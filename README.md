@@ -1,6 +1,6 @@
 # Offline Execution & Binary Patch Notes
 
-![Build](https://img.shields.io/badge/Build-Under_work-brightyellow)
+![Build](https://img.shields.io/badge/Build-Under_work-yellow)
 ![Keyfile](https://img.shields.io/badge/hexlic-Not_Required-blue)
 ![Warnings](https://img.shields.io/badge/Warnings-Removed-brightgreen)
 ![Lumina](https://img.shields.io/badge/Lumina-Not_Working-red)
